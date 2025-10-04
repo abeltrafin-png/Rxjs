@@ -1,0 +1,13 @@
+<section class="testimonials">
+  <h2>Testimoni Pelanggan</h2>
+  <form class="comment-form" (submit)="addComment()">
+    <textarea [(ngModel)]="newComment" name="comment" placeholder="Tulis komentar Anda di sini..." required></textarea>
+    <button type="submit">Tambah Komentar</button>
+  </form>
+  <div class="testimonial-grid">
+    <div class="testimonial-card" *ngFor="let comment of comments">
+      <p>"{{ comment.text }}"</p>
+      <cite>- {{ comment.author }}</cite>
+    </div>
+  </div>
+</section>
