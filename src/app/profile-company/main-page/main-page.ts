@@ -5,6 +5,7 @@ import { CommonModule } from '@angular/common';
   selector: 'app-main-page',
   standalone: true,
   imports: [CommonModule],
-  template: `<p>Selamat datang di halaman utama perusahaan!</p>`
+  templateUrl: './main-page.html',
+  styleUrls: ['./main-page.css']
 })
 export class MainPage {}
