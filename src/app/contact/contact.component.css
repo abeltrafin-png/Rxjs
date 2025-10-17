@@ -1,0 +1,66 @@
+.contact-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.filter-toggle {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 0 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+  cursor: pointer;
+}
+
+button.active {
+  background-color: #007bff;
+  color: white;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-item {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contact-id {
+  font-weight: bold;
+  font-size: 0.9em;
+  color: #666;
+}
+
+.contact-nama {
+  font-size: 1.1em;
+}
+
+.contact-item:last-child {
+  border-bottom: none;
+}
+
+.online {
+  color: green;
+}
+
+.offline {
+  color: red;
+}

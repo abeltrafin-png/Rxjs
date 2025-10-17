@@ -1,0 +1,34 @@
+<div class="contact-container">
+  <h2>Daftar Kontak</h2>
+  <div class="filter-toggle">
+    <button
+      [class.active]="showOnline === true"
+      (click)="toggleFilter(true)"
+    >
+      Online
+    </button>
+    <button
+      [class.active]="showOnline === false"
+      (click)="toggleFilter(false)"
+    >
+      Offline
+    </button>
+    <button
+      [class.active]="showOnline === null"
+      (click)="toggleFilter(null)"
+    >
+      Semua
+    </button>
+  </div>
+  <ul class="contact-list">
+    <li *ngFor="let contact of onlineContacts$ | async" class="contact-item">
+      <div class="contact-info">
+        <span class="contact-id">ID: {{ contact.id }}</span>
+        <span class="contact-nama">{{ contact.nama }}</span>
+        <small [class.online]="contact.online" [class.offline]="!contact.online">
+          {{ contact.online ? 'Online' : 'Offline' }}
+        </small>
+      </div>
+    </li>
+  </ul>
+</div>

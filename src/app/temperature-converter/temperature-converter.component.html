@@ -1,0 +1,27 @@
+<div class="converter-container">
+  <h2>Konverter Suhu</h2>
+  <div class="input-group">
+    <label for="celsius">Celsius:</label>
+    <input
+      id="celsius"
+      type="number"
+      [value]="celsius$ | async"
+      (input)="onCelsiusChange($event.target.value)"
+      placeholder="Masukkan suhu dalam Celsius"
+    />
+  </div>
+  <div class="input-group">
+    <label for="fahrenheit">Fahrenheit:</label>
+    <input
+      id="fahrenheit"
+      type="number"
+      [value]="fahrenheit$ | async"
+      (input)="onFahrenheitChange($event.target.value)"
+      placeholder="Masukkan suhu dalam Fahrenheit"
+    />
+  </div>
+  <div class="result">
+    <p>Celsius: {{ celsius$ | async | number:'1.2-2' }} °C</p>
+    <p>Fahrenheit: {{ fahrenheit$ | async | number:'1.2-2' }} °F</p>
+  </div>
+</div>

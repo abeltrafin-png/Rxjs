@@ -1,13 +1,12 @@
-<h1>Profil Company</h1>
+<h2>Profil Perusahaan</h2>
 
-<!-- Navigasi submenu -->
-<ul class="nav nav-tabs">
-  <li class="nav-item"><a routerLink="main-page" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}" class="nav-link">Main Page</a></li>
-  <li class="nav-item"><a routerLink="alamat" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}" class="nav-link">Alamat</a></li>
-  <li class="nav-item"><a routerLink="visi-misi" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}" class="nav-link">Visi Misi</a></li>
-  <li class="nav-item"><a routerLink="product" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}" class="nav-link">Product</a></li>
-  <li class="nav-item"><a routerLink="komentar" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}" class="nav-link">Komentar</a></li>
-</ul>   
+<nav class="nav nav-tabs mb-3">
+  <a routerLink="main-page" routerLinkActive="active" class="nav-link">Main Page</a>
+  <a routerLink="visi-misi" routerLinkActive="active" class="nav-link">Visi Misi</a>
+  <a routerLink="alamat" routerLinkActive="active" class="nav-link">Alamat</a>
+  <a routerLink="product" routerLinkActive="active" class="nav-link">Product</a>
+  <a routerLink="komentar" routerLinkActive="active" class="nav-link">Komentar</a>
+</nav>
 
-<!-- Tempat isi child route -->
+<!-- router outlet anak -->
 <router-outlet></router-outlet>

@@ -1,0 +1,39 @@
+<div class="calculator-container">
+  <h2>Kalkulator Luas Persegi Panjang</h2>
+  <div class="input-group">
+    <label for="length">Panjang:</label>
+    <input
+      id="length"
+      type="text"
+      [(ngModel)]="length"
+      (input)="onLengthChange($event.target.value)"
+      placeholder="Masukkan panjang"
+    />
+  </div>
+  <div class="input-group">
+    <label for="width">Lebar:</label>
+    <input
+      id="width"
+      type="text"
+      [(ngModel)]="width"
+      (input)="onWidthChange($event.target.value)"
+      placeholder="Masukkan lebar"
+    />
+  </div>
+  <div class="result">
+    <p>Luas: {{ area$ | async }} cm²</p>
+  </div>
+
+  <div class="history-section">
+    <h3>Riwayat Kalkulasi</h3>
+    <ul class="history-list" *ngIf="(history$ | async)?.length; else noHistory">
+      <li *ngFor="let entry of history$ | async" class="history-item">
+        <span>Panjang: {{ entry.length }}, Lebar: {{ entry.width }}, Luas: {{ entry.area }} cm²</span>
+        <small>{{ entry.timestamp | date:'short' }}</small>
+      </li>
+    </ul>
+    <ng-template #noHistory>
+      <p class="no-history">Belum ada riwayat kalkulasi.</p>
+    </ng-template>
+  </div>
+</div>

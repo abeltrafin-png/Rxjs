@@ -1,5 +1,15 @@
-# TODO for Creating Company Address Display
+# TODO: Contact List App with RxJs Filtering
 
-- [x] Edit alamat.html to add HTML structure for displaying company address
-- [x] Add sample company address content (e.g., street, city, country)
-- [x] Optionally, add basic styling in alamat.css if needed
+## Steps to Complete
+
+- [x] Create contact.model.ts: Define Contact interface with id, nama, online.
+- [x] Create contact.service.ts: Service with BehaviorSubject for contacts and filter, combineLatest for online/offline lists.
+- [x] Create ContactComponent files:
+  - [x] contact.component.ts
+  - [x] contact.component.html
+  - [x] contact.component.css
+  - [x] contact.component.spec.ts
+- [x] Update app.module.ts: Add ContactComponent to declarations.
+- [x] Update app.routes.ts: Add route for '/contact' pointing to ContactComponent.
+- [x] Update app.html: Add navigation link to the contact route.
+- [x] Followup: Test the app by running and navigating to /contact, verify filtering works reactively.

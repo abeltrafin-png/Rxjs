@@ -10,10 +10,11 @@ import { Alamat } from './profile-company/alamat/alamat';
 import { VisiMisi } from './profile-company/visi-misi/visi-misi';
 import { Product } from './profile-company/product/product';
 import { Komentar } from './profile-company/komentar/komentar';
+import { RectangleCalculatorComponent } from './rectangle-calculator/rectangle-calculator.component';
+import { ContactComponent } from './contact/contact.component';
 
 @NgModule({
   declarations: [
-    AppComponent,
     ProfileCompany,
     MainPage,
     Alamat,
@@ -24,7 +25,9 @@ import { Komentar } from './profile-company/komentar/komentar';
   imports: [
     BrowserModule,
     RouterModule.forRoot(routes),
-    FormsModule
+    FormsModule,
+    ContactComponent,
+    RectangleCalculatorComponent
   ],
   providers: [],
   bootstrap: [AppComponent]
